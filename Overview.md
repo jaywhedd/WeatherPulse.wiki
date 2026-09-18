@@ -1,8 +1,9 @@
-WeatherPulse demonstrates a complete weather workflow from API extraction through database storage, transformation, alerting, scheduling, and analysis.
+WeatherPulse demonstrates a complete weather workflow from API extraction through database storage, transformation, alerting, scheduling, 
 
-### Core Deliverable
+### Description
+WeatherPulse is a data engineering pipeline that ingests live weather data from a public API, processes it through a structured ETL flow, and stores it in a PostgreSQL database designed around staging and fact tables. The pipeline also includes a lightweight alerting layer that flags severe weather conditions based on configurable thresholds.
 
-The repository should fetch weather data, store raw responses, transform observations, load them safely, detect severe conditions, run on a schedule, backfill historical data, and demonstrate analytical queries in a video.
+Built entirely in Python, it demonstrates core data engineering concepts — extraction from an external API, staged vs. structured data storage, idempotent transformation logic, scheduled/automated execution, and downstream analytical querying — in a focused, well-scoped system.
 
 ### Scope
 
