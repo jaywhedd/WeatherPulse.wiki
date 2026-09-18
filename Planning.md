@@ -1,4 +1,4 @@
-## Used [MIROBOARD](https://miro.com/app/board/uXjVHlNmavE=/?share_link_id=362131899445) to under click for the link 
+## Most plan was made on [MIRO](https://miro.com/app/board/uXjVHlNmavE=/?share_link_id=362131899445) click on all caps "Miro" to see the planning board 
 
 ### Initial Plan
 
