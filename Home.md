@@ -36,21 +36,21 @@ Open-Meteo API -> Extract -> raw_weather -> Transform -> fact_weather
 
 ## Wiki Pages
 
-- [Project Overview](#project-overview)
-- [Architecture](#architecture)
-- [Data Pipeline](#data-pipeline)
-- [Database Schema](#database-schema)
-- [Build Steps](#build-steps)
-- [Commands](#commands)
-- [Tools and Setup](#tools-and-setup)
-- [Configuration](#configuration)
-- [Alerting](#alerting)
-- [Backfill and Analysis](#backfill-and-analysis)
-- [Testing](#testing)
-- [Troubleshooting](#troubleshooting)
-- [Scope and Stretch Goals](#scope-and-stretch-goals)
-- [Diary Log](#diary-log)
-- [Planning](#planning)
+- [[Project Overview]](#project-overview)
+- [[Architecture]](#architecture)
+- [[Data Pipeline]](#data-pipeline)
+- [[Database Schema]](#database-schema)
+- [[Build Steps]](#build-steps)
+- [[Commands]](#commands)
+- [[Tools and Setup]](#tools-and-setup)
+- [[Configuration]](#configuration)
+- [[Alerting]](#alerting)
+- [[Backfill and Analysis]](#backfill-and-analysis)
+- [[Testing]](#testing)
+- [[Troubleshooting]](#troubleshooting)
+- [[Scope and Stretch Goals]](#scope-and-stretch-goals)
+- [[Diary Log]](#diary-log)
+- [[Planning]](#planning)
 
 
 ## Architecture
