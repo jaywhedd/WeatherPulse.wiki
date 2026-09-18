@@ -1,8 +1,8 @@
-# WeatherPulse — Project Wiki
+# WeatherPulse Project Wiki
 
 ## Home
 
-### WeatherPulse — Weather ETL Pipeline
+### WeatherPulse - Weather ETL Pipeline:
 
 A solo data engineering project that builds an end-to-end ETL pipeline for weather data using Python and PostgreSQL.
 
