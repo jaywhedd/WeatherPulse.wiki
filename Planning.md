@@ -1,5 +1,3 @@
-## Planning
-
 ### used Miro to under click for the link 
 
 ### Initial Plan
