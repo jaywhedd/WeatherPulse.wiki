@@ -26,7 +26,7 @@ Open-Meteo API -> Extract -> raw_weather -> Transform -> fact_weather
                                                         +-> Alert checks -> weather_alert
 ```
 
-### Technology Stack
+### TechStack
 
 - Python
 - PostgreSQL
