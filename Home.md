@@ -35,9 +35,9 @@ Open-Meteo API -> Extract -> raw_weather -> Transform -> fact_weather
 - Jupyter Notebook, pandas, and matplotlib
 
 ## Wiki Pages
-- **[[Overview]]** ([[description]])
-- **[[Architecture]]**
-- **[[Setup and Usage]]**
+- **[[Overview]]** - (description)
+- **[[Architecture]]** - (data pipeline + database schema)
+- **[[Setup and Usage]]** - (tools, config, commands, build steps)
 - **[[Alerting and Analysis]]**
-- **[[Planning]]**
+- **[[Planning]]** - (Miro link)
 - **[[Diary Log]]**
