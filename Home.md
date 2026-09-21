@@ -27,7 +27,7 @@ Open-Meteo API -> Extract -> raw_weather -> Transform -> fact_weather
 ```
 
 ### TechStack
-
+- Github
 - Python
 - PostgreSQL
 - Open-Meteo API
