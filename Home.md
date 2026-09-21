@@ -31,8 +31,7 @@ Open-Meteo API -> Extract -> raw_weather -> Transform -> fact_weather
 - Python
 - PostgreSQL
 - Open-Meteo API
-- `requests`, `psycopg2`, `APScheduler`, `python-dotenv`, `PyYAML`
-- Jupyter Notebook, pandas, and matplotlib
+- psycopg2, requests, APScheduler, PyYAML, pandas, matplotlib
 
 ## Wiki Pages
 - **[[Overview]]** - (description)
