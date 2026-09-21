@@ -32,6 +32,8 @@ Open-Meteo API -> Extract -> raw_weather -> Transform -> fact_weather
 - PostgreSQL
 - Open-Meteo API
 - psycopg2, requests, APScheduler, PyYAML, pandas, matplotlib
+- Miro
+- Vscode
 
 ## Wiki Pages
 - **[[Overview]]** - (description)
