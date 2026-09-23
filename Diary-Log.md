@@ -26,7 +26,7 @@
 - wired up the specific helpers on top of it: upsert_city, insert_raw_weather, upsert_fact_weather, insert_alert, mark_raw_processed
 - had claude double check it, all queries are parameterized so no sql injection worries
 - feeling good, this was the "boring but necessary" file and it's done now
-- next: extract.py, transform.py, alerts.py, scheduler.py — the fun part where things actually start running
+- next: extract.py, transform.py, alerts.py, scheduler.py, the fun part where things actually start running
 
 ## Log 4 23/09/2026
 - big one today, stubbed out and implemented all four remaining core files
