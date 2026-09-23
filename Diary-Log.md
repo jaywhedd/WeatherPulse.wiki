@@ -18,3 +18,23 @@
 - finished cities.yaml too, tracking 5 SA cities + set my alert thresholds
 - locked in my build order so future me doesn't get lost: schema -> config -> load.py -> extract.py -> transform.py -> alerts.py -> scheduler.py
 - next up: actually writing load.py, the schema + config are just sitting pretty waiting to be used
+
+## Log 3 22/09/2026
+- built out load.py today, this one's basically the backbone for everything else
+- wrote get_connection() to pull creds from env vars, no more hardcoded passwords floating around
+- made a generic upsert() helper so i'm not repeating the same INSERT...ON CONFLICT logic five times
+- wired up the specific helpers on top of it: upsert_city, insert_raw_weather, upsert_fact_weather, insert_alert, mark_raw_processed
+- had claude double check it, all queries are parameterized so no sql injection worries
+- feeling good, this was the "boring but necessary" file and it's done now
+- next: extract.py, transform.py, alerts.py, scheduler.py — the fun part where things actually start running
+
+## Log 4 23/09/2026
+- big one today, stubbed out and implemented all four remaining core files
+- extract.py: pulls cities from cities.yaml, hits open-meteo, dumps raw response into raw_weather. this was the "does it actually run" milestone
+- transform.py: reads unprocessed raw_weather rows, parses out temp/humidity/wind/etc, maps weather codes to actual text conditions, writes to fact_weather
+- alerts.py: checks fact_weather readings against my thresholds from the yaml, logs anything that trips extreme heat/cold/wind/rain
+- scheduler.py: wires all three together, can run once or on a loop with apscheduler
+- ran through it logically end to end: extract -> transform -> alerts, order matters since each one depends on the last
+- committed each one separately with proper commit messages instead of one big dump
+- next: actually run this thing against a real postgres db and see what breaks 
+- also edited and added to my wiki, miro and taskboard ! project is almost on its final leg
