@@ -38,3 +38,14 @@
 - committed each one separately with proper commit messages instead of one big dump
 - next: actually run this thing against a real postgres db and see what breaks 
 - also edited and added to my wiki, miro and taskboard ! project is almost on its final leg
+
+## Log 5 24/09/2026
+- Yay final sprint for the project now:
+- spent today on docs instead of code for once, gotta make the project look as good as it actually is
+- went back into WIKI.md and turned the diary section into this casual bullet style instead of the boring formal version, way more "me" and honestly easier to write lol
+- finalized README.md — added clear steps for starting postgres, the exact --run-once command for demo mode, and a proper quick start section for anyone opening this cold
+- found + fixed a small bug in load.py (id_column thing), small but glad i caught it before recording
+- cleaned up analysis.ipynb so it's actually presentable now
+- staged and committed everything: README.md, WIKI.md, .gitignore, load.py fix, the cleaned notebook
+- feeling like the project is finally "demo ready" and not just "code exists" ready
+- next: actually run through the full demo myself before filming, don't wanna find bugs on camera
