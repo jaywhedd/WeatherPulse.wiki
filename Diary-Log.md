@@ -43,7 +43,7 @@
 - Yay final sprint for the project now:
 - spent today on docs instead of code for once, gotta make the project look as good as it actually is
 - went back into WIKI.md and turned the diary section into this casual bullet style instead of the boring formal version, way more "me" and honestly easier to write lol
-- finalized README.md — added clear steps for starting postgres, the exact --run-once command for demo mode, and a proper quick start section for anyone opening this cold
+- finalized README.md: added clear steps for starting postgres, the exact --run-once command for demo mode, and a proper quick start section for anyone opening this cold
 - found + fixed a small bug in load.py (id_column thing), small but glad i caught it before recording
 - cleaned up analysis.ipynb so it's actually presentable now
 - staged and committed everything: README.md, WIKI.md, .gitignore, load.py fix, the cleaned notebook
